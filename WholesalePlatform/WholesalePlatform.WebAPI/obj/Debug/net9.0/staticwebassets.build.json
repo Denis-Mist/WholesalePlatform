@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "XT/Z7rpr0TusfwEjCxkPPJBh1zEKpt9cvE6SkccQUxQ=",
+  "Source": "WholesalePlatform.WebAPI",
+  "BasePath": "_content/WholesalePlatform.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

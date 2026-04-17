@@ -1,0 +1,15 @@
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\bin\Debug\net9.0\WholesalePlatform.Application.deps.json
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\bin\Debug\net9.0\WholesalePlatform.Application.dll
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\bin\Debug\net9.0\WholesalePlatform.Application.pdb
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\bin\Debug\net9.0\WholesalePlatform.Domain.dll
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\bin\Debug\net9.0\WholesalePlatform.Domain.pdb
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\obj\Debug\net9.0\WholesalePlatform.Application.csproj.AssemblyReference.cache
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\obj\Debug\net9.0\WholesalePlatform.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\obj\Debug\net9.0\WholesalePlatform.Application.AssemblyInfoInputs.cache
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\obj\Debug\net9.0\WholesalePlatform.Application.AssemblyInfo.cs
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\obj\Debug\net9.0\WholesalePlatform.Application.csproj.CoreCompileInputs.cache
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\obj\Debug\net9.0\Wholesal.17108D88.Up2Date
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\obj\Debug\net9.0\WholesalePlatform.Application.dll
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\obj\Debug\net9.0\refint\WholesalePlatform.Application.dll
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\obj\Debug\net9.0\WholesalePlatform.Application.pdb
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Application\obj\Debug\net9.0\ref\WholesalePlatform.Application.dll

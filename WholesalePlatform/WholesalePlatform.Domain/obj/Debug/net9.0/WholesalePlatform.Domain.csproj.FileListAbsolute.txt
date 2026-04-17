@@ -1,0 +1,11 @@
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\bin\Debug\net9.0\WholesalePlatform.Domain.deps.json
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\bin\Debug\net9.0\WholesalePlatform.Domain.dll
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\bin\Debug\net9.0\WholesalePlatform.Domain.pdb
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\obj\Debug\net9.0\WholesalePlatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\obj\Debug\net9.0\WholesalePlatform.Domain.AssemblyInfoInputs.cache
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\obj\Debug\net9.0\WholesalePlatform.Domain.AssemblyInfo.cs
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\obj\Debug\net9.0\WholesalePlatform.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\obj\Debug\net9.0\WholesalePlatform.Domain.dll
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\obj\Debug\net9.0\refint\WholesalePlatform.Domain.dll
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\obj\Debug\net9.0\WholesalePlatform.Domain.pdb
+C:\Users\Денис\source\repos\WholesalePlatform\WholesalePlatform.Domain\obj\Debug\net9.0\ref\WholesalePlatform.Domain.dll
